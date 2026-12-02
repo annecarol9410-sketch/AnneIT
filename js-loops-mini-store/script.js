@@ -9,5 +9,5 @@ console.log("Store Inventory:");
 // the code block has been executed
 for (let i = 0; i < inventory.length; i++) {
     // use console.log to print the i-th item of the inventory array
-    console.log(inventory[i])
+    console.log(inventory[i]);
 }
