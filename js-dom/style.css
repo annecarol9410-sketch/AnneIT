@@ -1,0 +1,42 @@
+/* change all text to the same sans-serif font */
+body {
+    font-family: sans-serif;
+}
+
+/* set the heading to pink text color */
+h1 {
+    color: pink;
+}
+
+/* set the label colors to purple */
+label {
+    color: purple;
+}
+
+/* 
+ * add spacing before all of the inputs so that the labels are not too close 
+ * also, make the input text boxes wider and have larger text
+ */
+input {
+    margin-top: 10px;
+    width: 200px;
+    font-size: 16px;
+}
+
+/* button should have its own styling with a light blue background and bigger text */
+button {
+    background-color: lightblue;
+    font-size: 16px;
+
+    /* make the button size bigger and round the corners */
+    width: 100px;
+    border-radius: 10px;
+
+    /* make the cursor into a hand instead of the default pointy cursor */
+    cursor: pointer;
+}
+
+/* output text in the p tags should be bold */
+.outputBold {
+    font-weight: bold;
+}

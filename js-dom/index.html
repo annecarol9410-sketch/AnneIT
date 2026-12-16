@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Information</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Student Information</h1>
+
+    <!-- input for the student's first name -->
+    <label for="firstName">First Name</label>
+    <br>
+    <input type="text" id="firstName" name="firstName">
+
+    <br><br>
+
+    <!-- input for the student's last name -->
+    <label for="lastName">Last Name</label>
+    <br>
+    <input type="text" id="lastName" name="lastName">
+
+    <br><br>
+
+    <!-- input for the student's favorite programming language -->
+    <label for="programmingLanguage">Favorite Programming Language</label>
+    <br>
+    <input type="text" id="programmingLanguage" name="programmingLanguage">
+
+    <br><br>
+
+    <!-- allow users to submit and trigger the displaying of the output through the displayOutput javascript function -->
+    <button type="submit" onclick="displayOutput()">Submit</button>
+
+    <!-- output section where the submitted information will be displayed -->
+    <h2>Submitted Information</h2>
+
+    <!-- should output the first name that the user submitted -->
+    <div>
+        <p class="outputBold">First Name:</p>
+        <p id="firstNameOutput"></p>
+    </div>
+
+    <!-- should output the last name that the user submitted -->
+    <div>
+        <p class="outputBold">Last Name:</p>
+        <p id="lastNameOutput"></p>
+    </div>
+
+    <!-- should output the favorite programming language that the user submitted -->
+    <div>
+        <p class="outputBold">Favorite Programming Language:</p>
+        <p id="programmingLangOutput"></p>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
